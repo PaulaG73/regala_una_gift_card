@@ -38,7 +38,7 @@
           <div class="wa-links">
             <a
               class="wa"
-              href="https://wa.me/56996450950?text=Hola%2C%20me%20regalaron%20una%20Gift%20Card%20de%20Mujer%20Andina%20Wines%20y%20quisiera%20coordinar%20la%20visita."
+              href="https://wa.me/56996450950?text=Hola%2C%20quiero%20comprar%20una%20gift%20card%20de%20Mujer%20Andina%20Wines."
               target="_blank"
               rel="noopener"
             >
@@ -49,7 +49,7 @@
             </a>
             <a
               class="wa"
-              href="https://wa.me/56998241579?text=Hola%2C%20me%20regalaron%20una%20Gift%20Card%20de%20Mujer%20Andina%20Wines%20y%20quisiera%20coordinar%20la%20visita."
+              href="https://wa.me/56998241579?text=Hola%2C%20quiero%20comprar%20una%20gift%20card%20de%20Mujer%20Andina%20Wines."
               target="_blank"
               rel="noopener"
             >
