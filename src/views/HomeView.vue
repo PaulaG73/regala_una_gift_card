@@ -82,6 +82,10 @@
           <li><span>3 pax</span><span class="amount">$150.000</span></li>
           <li><span>Desde 4 pax</span><span class="amount">$45.000 <span class="per">por pax</span></span></li>
         </ul>
+        <p class="includes">
+          <span>Incluye</span> tabla de quesos, frutos secos y frutas de la estación.<br>
+          <span>No incluye</span> transporte a la viña.
+        </p>
       </section>
 
       <div class="identity">
@@ -424,6 +428,25 @@ h1 {
   color: rgba(228, 201, 138, 0.9);
 }
 
+.includes {
+  margin: 14px 0 0;
+  max-width: 32ch;
+  font-family: "Raleway", sans-serif;
+  font-size: 12px;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.5;
+  color: rgba(244, 247, 241, 0.78);
+}
+
+.includes span {
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #e4c98a;
+}
+
 .address {
   margin: 0;
   font-family: "Raleway", sans-serif;
@@ -635,7 +658,8 @@ h1 {
     white-space: nowrap;
   }
 
-  .prices {
+  .prices,
+  .includes {
     margin-left: auto;
     margin-right: auto;
   }
